@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2026</title>
+
+<style>
+body {
+    margin: 0;
+    background: radial-gradient(circle, #111, #000);
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 42px;
+    margin-top: 80px;
+    color: gold;
+    animation: glow 1.5s infinite alternate;
+}
+
+h2 {
+    margin-top: 15px;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+p {
+    margin-top: 25px;
+    font-size: 16px;
+    color: #ddd;
+}
+
+.footer {
+    margin-top: 50px;
+    font-size: 20px;
+    color: #00ffcc;
+    animation: nameGlow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 30px orange; }
+}
+
+@keyframes nameGlow {
+    from { text-shadow: 0 0 10px #00ffcc; }
+    to { text-shadow: 0 0 25px #00ffaa; }
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: gold;
+    top: -10px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy New Year 2026 🎉</h1>
+<h2>Wishing You Success, Growth & Happiness</h2>
+
+<p>
+May this year bring new opportunities,<br>
+strong achievements, and endless positivity.
+</p>
+
+<div class="footer">
+— Best Wishes from <b>AMIN SHAIKH</b> 💼✨
+</div>
+
+<script>
+// Confetti generator
+for (let i = 0; i < 80; i++) {
+    const confetti = document.createElement("div");
+    confetti.className = "confetti";
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    confetti.style.backgroundColor =
+        ["#ffd700", "#ff4d4d", "#00ffcc", "#ffffff"][Math.floor(Math.random() * 4)];
+    document.body.appendChild(confetti);
+}
+</script>
+
+</body>
+</html>
